@@ -1,0 +1,311 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ActivityManagerApp</name>
+    </assembly>
+    <members>
+        <member name="T:ActivityManagerApp.DataAccess.ActivityDatabaseManager">
+            <summary>
+            Manages activities stored in the MySQL database.
+            </summary>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.ActivityDatabaseManager.GetAllActivities">
+            <summary>
+            Gets all activities from the database.
+            </summary>
+            <returns>A list of activities.</returns>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.ActivityDatabaseManager.AddFitnessActivity(ActivityManagerApp.Models.FitnessActivity)">
+            <summary>
+            Adds a fitness activity to the database.
+            </summary>
+            <param name="activity">The fitness activity to add.</param>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.ActivityDatabaseManager.AddEntertainmentActivity(ActivityManagerApp.Models.EntertainmentActivity)">
+            <summary>
+            Adds an entertainment activity to the database.
+            </summary>
+            <param name="activity">The entertainment activity to add.</param>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.ActivityDatabaseManager.SearchActivitiesByDate(System.DateTime,System.String)">
+            <summary>
+            Searches for activities using a date and search condition.
+            </summary>
+            <param name="searchDate">The date to search for.</param>
+            <param name="searchCondition">The condition: Before, On or After.</param>
+            <returns>A list of matching activities.</returns>
+        </member>
+        <member name="T:ActivityManagerApp.DataAccess.DatabaseConnection">
+            <summary>
+            Manages connections to the ActivitiesDB MySQL database.
+            </summary>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.DatabaseConnection.GetConnection">
+            <summary>
+            Creates a new connection to the MySQL database.
+            </summary>
+            <returns>
+            A new MySqlConnection object configured with the database connection settings.
+            </returns>
+        </member>
+        <member name="T:ActivityManagerApp.DataAccess.EntertainmentCsvRecord">
+            <summary>
+            Represents an entertainment activity record in the CSV file.
+            Defines the CSV field structure and data conversion format used by the FileHelpers library.
+            </summary>
+        </member>
+        <member name="F:ActivityManagerApp.DataAccess.EntertainmentCsvRecord.DateStartTime">
+            <summary>
+            Gets or sets the scheduled date and time of the activity.
+            </summary>
+        </member>
+        <member name="F:ActivityManagerApp.DataAccess.EntertainmentCsvRecord.Title">
+            <summary>
+            Gets or sets the title of the entertainment activity.
+            </summary>
+        </member>
+        <member name="F:ActivityManagerApp.DataAccess.EntertainmentCsvRecord.Cost">
+            <summary>
+            Gets or sets the participation cost of the activity.
+            </summary>
+        </member>
+        <member name="F:ActivityManagerApp.DataAccess.EntertainmentCsvRecord.MinParticipants">
+            <summary>
+            Gets or sets the minimum number of participants required.
+            </summary>
+        </member>
+        <member name="T:ActivityManagerApp.DataAccess.EntertainmentCsvManager">
+            <summary>
+            Manages reading, writing and adding entertainment activity records using a CSV file and the FileHelpers library.
+            </summary>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.EntertainmentCsvManager.#ctor(System.String)">
+            <summary>
+            Initializes the entertainment CSV manager with the specified file path.
+            </summary>
+            <param name="filePath">
+            The path to the entertainment activities CSV file.
+            </param>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.EntertainmentCsvManager.ReadActivities">
+            <summary>
+            Reads entertainment activity records from the CSV file and converts them into EntertainmentActivity objects.
+            </summary>
+            <returns>
+            A list of entertainment activities read from the CSV file.
+            Returns an empty list if the file contains no activity records.
+            </returns>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.EntertainmentCsvManager.WriteActivities(System.Collections.Generic.List{ActivityManagerApp.Models.EntertainmentActivity})">
+            <summary>
+            Writes the supplied entertainment activities to the CSV file, replacing its existing contents.
+            </summary>
+            <param name="activities">
+            The list of entertainment activities to write to the CSV file.
+            </param>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.EntertainmentCsvManager.AddActivity(ActivityManagerApp.Models.EntertainmentActivity)">
+            <summary>
+            Adds a new entertainment activity to the existing CSV records.
+            Reads the current records, adds the new activity, and writes the updated list back to the CSV file.
+            </summary>
+            <param name="activity">
+            The entertainment activity to add.
+            </param>
+        </member>
+        <member name="T:ActivityManagerApp.DataAccess.FitnessCsvManager">
+            <summary>
+            Manages reading, writing and adding fitness activity records using a CSV file and the CsvHelper library.
+            </summary>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.FitnessCsvManager.#ctor(System.String)">
+            <summary>
+            Initializes the fitness CSV manager with the specified file path.
+            </summary>
+            <param name="filePath">
+            The path to the fitness activities CSV file.
+            </param>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.FitnessCsvManager.ReadActivities">
+            <summary>
+            Reads fitness activity records from the CSV file and converts them into FitnessActivity objects.
+            </summary>
+            <returns>
+            A list of fitness activities read from the CSV file.
+            </returns>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.FitnessCsvManager.WriteActivities(System.Collections.Generic.List{ActivityManagerApp.Models.FitnessActivity})">
+            <summary>
+            Writes the supplied fitness activities to the CSV file, replacing its existing contents.
+            </summary>
+            <param name="activities">
+            The list of fitness activities to write to the CSV file.
+            </param>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.FitnessCsvManager.AddActivity(ActivityManagerApp.Models.FitnessActivity)">
+            <summary>
+            Adds a new fitness activity to the existing CSV records.
+            Reads the current records, adds the new activity, and writes the updated list back to the CSV file.
+            </summary>
+            <param name="activity">
+            The fitness activity to add.
+            </param>
+        </member>
+        <member name="T:ActivityManagerApp.DataAccess.FitnessActivityMap">
+            <summary>
+            Defines the CSV column mappings and date format for FitnessActivity records using CsvHelper.
+            </summary>
+        </member>
+        <member name="M:ActivityManagerApp.DataAccess.FitnessActivityMap.#ctor">
+            <summary>
+            Initializes the fitness activity CSV mapping, including the date, title, cost and location fields.
+            </summary>
+        </member>
+        <member name="T:ActivityManagerApp.Form1">
+            <summary>
+            Represents the main application form for managing fitness and entertainment activities.
+            Provides functionality to add, search, display and export activity records using CSV files.
+            </summary>
+        </member>
+        <member name="M:ActivityManagerApp.Form1.#ctor">
+            <summary>
+            Initializes the main application form, configures the user interface controls, and initialises the CSV managers.
+            </summary>
+        </member>
+        <member name="F:ActivityManagerApp.Form1.components">
+            <summary>
+             Required designer variable.
+            </summary>
+        </member>
+        <member name="M:ActivityManagerApp.Form1.Dispose(System.Boolean)">
+            <summary>
+             Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:ActivityManagerApp.Form1.InitializeComponent">
+            <summary>
+             Required method for Designer support - do not modify
+             the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="T:ActivityManagerApp.Models.Activity">
+            <summary>
+            Represents the base class for all activity types.
+            Contains the common properties shared by fitness
+            and entertainment activities.
+            </summary>
+        </member>
+        <member name="P:ActivityManagerApp.Models.Activity.DateStartTime">
+            <summary>
+            Gets or sets the scheduled date and time of the activity.
+            </summary>
+        </member>
+        <member name="P:ActivityManagerApp.Models.Activity.Title">
+            <summary>
+            Gets or sets the title or name of the activity.
+            </summary>
+        </member>
+        <member name="P:ActivityManagerApp.Models.Activity.Cost">
+            <summary>
+            Gets or sets the participation cost of the activity.
+            </summary>
+        </member>
+        <member name="T:ActivityManagerApp.Models.ActivityDisplayModel">
+            <summary>
+            Represents a combined display model for fitness and entertainment activities in the application.
+            Provides a common structure for displaying different activity types in the DataGridView.
+            </summary>
+        </member>
+        <member name="P:ActivityManagerApp.Models.ActivityDisplayModel.ActivityType">
+            <summary>
+            Gets or sets the type of activity, either Fitness or Entertainment.
+            </summary>
+        </member>
+        <member name="P:ActivityManagerApp.Models.ActivityDisplayModel.DateStartTime">
+            <summary>
+            Gets or sets the scheduled date and time of the activity.
+            </summary>
+        </member>
+        <member name="P:ActivityManagerApp.Models.ActivityDisplayModel.Title">
+            <summary>
+            Gets or sets the title or name of the activity.
+            </summary>
+        </member>
+        <member name="P:ActivityManagerApp.Models.ActivityDisplayModel.Cost">
+            <summary>
+            Gets or sets the participation cost of the activity.
+            </summary>
+        </member>
+        <member name="P:ActivityManagerApp.Models.ActivityDisplayModel.Location">
+            <summary>
+            Gets or sets the location of a fitness activity.
+            This property is not applicable to entertainment activities.
+            </summary>
+        </member>
+        <member name="P:ActivityManagerApp.Models.ActivityDisplayModel.MinParticipants">
+            <summary>
+            Gets or sets the minimum number of participants required for an entertainment activity.
+            This property is not applicable to fitness activities.
+            </summary>
+        </member>
+        <member name="T:ActivityManagerApp.Models.EntertainmentActivity">
+            <summary>
+            Represents an entertainment activity.
+            Inherits common activity properties from the Activity base class and includes a minimum participant requirement.
+            </summary>
+        </member>
+        <member name="P:ActivityManagerApp.Models.EntertainmentActivity.MinParticipants">
+            <summary>
+            Gets or sets the minimum number of participants requiredfor the entertainment activity.
+            </summary>
+        </member>
+        <member name="T:ActivityManagerApp.Models.FitnessActivity">
+            <summary>
+            Represents a fitness activity.
+            Inherits common activity properties from the Activity base class and includes a location.
+            </summary>
+        </member>
+        <member name="P:ActivityManagerApp.Models.FitnessActivity.Location">
+            <summary>
+            Gets or sets the location where the fitness activity takes place.
+            </summary>
+        </member>
+        <member name="M:ActivityManagerApp.Program.Main">
+            <summary>
+             The main entry point for the application.
+            </summary>
+        </member>
+        <member name="T:ActivityManagerApp.Properties.Resources">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:ActivityManagerApp.Properties.Resources.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:ActivityManagerApp.Properties.Resources.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="T:ActivityManagerApp.ApplicationConfiguration">
+            <summary>
+             Bootstrap the application configuration.
+            </summary>
+        </member>
+        <member name="M:ActivityManagerApp.ApplicationConfiguration.Initialize">
+            <summary>
+             Bootstrap the application as follows:
+             <code>
+             global::System.Windows.Forms.Application.EnableVisualStyles();
+             global::System.Windows.Forms.Application.SetCompatibleTextRenderingDefault(false);
+             global::System.Windows.Forms.Application.SetHighDpiMode(HighDpiMode.SystemAware);
+            </code>
+            </summary>
+        </member>
+    </members>
+</doc>

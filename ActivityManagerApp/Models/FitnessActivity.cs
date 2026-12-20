@@ -6,11 +6,15 @@ using System.Threading.Tasks;
 
 namespace ActivityManagerApp.Models
 {
-    public class FitnessActivity
+    /// <summary>
+    /// Represents a fitness activity.
+    /// Inherits common activity properties from the Activity base class and includes a location.
+    /// </summary>
+    public class FitnessActivity : Activity
     {
-        public DateTime DateStartTime { get; set; }
-        public string Title { get; set; } = string.Empty;
-        public decimal Cost { get; set; }
+        /// <summary>
+        /// Gets or sets the location where the fitness activity takes place.
+        /// </summary>
         public string Location { get; set; } = string.Empty;
     }
 }

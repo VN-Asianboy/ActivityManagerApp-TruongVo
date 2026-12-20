@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\ActivityManagerApp.csproj": {}
+    "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\ActivityManagerApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\ActivityManagerApp.csproj": {
+    "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\ActivityManagerApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\ActivityManagerApp.csproj",
+        "projectUniqueName": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\ActivityManagerApp.csproj",
         "projectName": "ActivityManagerApp",
-        "projectPath": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\ActivityManagerApp.csproj",
+        "projectPath": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\ActivityManagerApp.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\obj\\",
+        "outputPath": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -57,6 +57,10 @@
             "FileHelpers": {
               "target": "Package",
               "version": "[3.5.2, )"
+            },
+            "MySqlConnector": {
+              "target": "Package",
+              "version": "[3.0.0, )"
             }
           },
           "imports": [

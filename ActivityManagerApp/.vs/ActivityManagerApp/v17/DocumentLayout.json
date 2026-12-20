@@ -1,26 +1,46 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|c:\\users\\user\\downloads\\tafe c#\\semester 2\\ictprg439 _use pre-existing components\\assessments\\event 3\\activitymanagerapp-truongvo\\activitymanagerapp\\dataaccess\\fitnesscsvmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|c:\\users\\user\\downloads\\tafe c#\\semester 2\\ictprg439 _use pre-existing components\\assessments\\event 3\\truongvo-activitymanagerapp-part3\\activitymanagerapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|c:\\users\\user\\downloads\\tafe c#\\semester 2\\ictprg439 _use pre-existing components\\assessments\\event 3\\truongvo-activitymanagerapp-part3\\activitymanagerapp\\dataaccess\\fitnesscsvmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|solutionrelative:dataaccess\\fitnesscsvmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|c:\\users\\user\\downloads\\tafe c#\\semester 2\\ictprg439 _use pre-existing components\\assessments\\event 3\\activitymanagerapp-truongvo\\activitymanagerapp\\dataaccess\\entertainmentcsvmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|c:\\users\\user\\downloads\\tafe c#\\semester 2\\ictprg439 _use pre-existing components\\assessments\\event 3\\truongvo-activitymanagerapp-part3\\activitymanagerapp\\dataaccess\\entertainmentcsvmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|solutionrelative:dataaccess\\entertainmentcsvmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|c:\\users\\user\\downloads\\tafe c#\\semester 2\\ictprg439 _use pre-existing components\\assessments\\event 3\\activitymanagerapp-truongvo\\activitymanagerapp\\models\\fitnessactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|solutionrelative:models\\fitnessactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|c:\\users\\user\\downloads\\tafe c#\\semester 2\\ictprg439 _use pre-existing components\\assessments\\event 3\\truongvo-activitymanagerapp-part3\\activitymanagerapp\\dataaccess\\activitydatabasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|solutionrelative:dataaccess\\activitydatabasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|c:\\users\\user\\downloads\\tafe c#\\semester 2\\ictprg439 _use pre-existing components\\assessments\\event 3\\activitymanagerapp-truongvo\\activitymanagerapp\\models\\entertainmentactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|c:\\users\\user\\downloads\\tafe c#\\semester 2\\ictprg439 _use pre-existing components\\assessments\\event 3\\truongvo-activitymanagerapp-part3\\activitymanagerapp\\models\\entertainmentactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|solutionrelative:models\\entertainmentactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|c:\\users\\user\\downloads\\tafe c#\\semester 2\\ictprg439 _use pre-existing components\\assessments\\event 3\\truongvo-activitymanagerapp-part3\\activitymanagerapp\\models\\fitnessactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|solutionrelative:models\\fitnessactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|c:\\users\\user\\downloads\\tafe c#\\semester 2\\ictprg439 _use pre-existing components\\assessments\\event 3\\truongvo-activitymanagerapp-part3\\activitymanagerapp\\dataaccess\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|solutionrelative:dataaccess\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|c:\\users\\user\\downloads\\tafe c#\\semester 2\\ictprg439 _use pre-existing components\\assessments\\event 3\\truongvo-activitymanagerapp-part3\\activitymanagerapp\\models\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|solutionrelative:models\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|c:\\users\\user\\downloads\\tafe c#\\semester 2\\ictprg439 _use pre-existing components\\assessments\\event 3\\truongvo-activitymanagerapp-part3\\activitymanagerapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C67B34-0FD5-40D5-876D-72E120500039}|ActivityManagerApp.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,71 +50,127 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FitnessCsvManager.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\DataAccess\\FitnessCsvManager.cs",
-              "RelativeDocumentMoniker": "DataAccess\\FitnessCsvManager.cs",
-              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\DataAccess\\FitnessCsvManager.cs",
-              "RelativeToolTip": "DataAccess\\FitnessCsvManager.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAA0wEQAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "Activity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\Models\\Activity.cs",
+              "RelativeDocumentMoniker": "Models\\Activity.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\Models\\Activity.cs",
+              "RelativeToolTip": "Models\\Activity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-29T00:35:53.152Z",
+              "WhenOpened": "2026-11-26T06:25:41.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T03:03:32.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAANwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T00:44:57.395Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "EntertainmentCsvManager.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\DataAccess\\EntertainmentCsvManager.cs",
-              "RelativeDocumentMoniker": "DataAccess\\EntertainmentCsvManager.cs",
-              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\DataAccess\\EntertainmentCsvManager.cs",
-              "RelativeToolTip": "DataAccess\\EntertainmentCsvManager.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAswBoAAAA3AAAAAAAAAA==",
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T23:52:24.858Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-28T23:16:23.556Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "FitnessActivity.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\Models\\FitnessActivity.cs",
-              "RelativeDocumentMoniker": "Models\\FitnessActivity.cs",
-              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\Models\\FitnessActivity.cs",
-              "RelativeToolTip": "Models\\FitnessActivity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Title": "FitnessCsvManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\DataAccess\\FitnessCsvManager.cs",
+              "RelativeDocumentMoniker": "DataAccess\\FitnessCsvManager.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\DataAccess\\FitnessCsvManager.cs",
+              "RelativeToolTip": "DataAccess\\FitnessCsvManager.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAADwvzIAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T23:35:32.023Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-29T00:35:53.152Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "EntertainmentActivity.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\Models\\EntertainmentActivity.cs",
-              "RelativeDocumentMoniker": "Models\\EntertainmentActivity.cs",
-              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\Models\\EntertainmentActivity.cs",
-              "RelativeToolTip": "Models\\EntertainmentActivity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Title": "EntertainmentCsvManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\DataAccess\\EntertainmentCsvManager.cs",
+              "RelativeDocumentMoniker": "DataAccess\\EntertainmentCsvManager.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\DataAccess\\EntertainmentCsvManager.cs",
+              "RelativeToolTip": "DataAccess\\EntertainmentCsvManager.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABAAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T23:35:50.088Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-28T23:52:24.858Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\Form1.cs",
-              "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\ActivityManagerApp-TruongVo\\ActivityManagerApp\\Form1.cs [Design]",
-              "RelativeToolTip": "Form1.cs [Design]",
+              "Title": "ActivityDatabaseManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\DataAccess\\ActivityDatabaseManager.cs",
+              "RelativeDocumentMoniker": "DataAccess\\ActivityDatabaseManager.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\DataAccess\\ActivityDatabaseManager.cs",
+              "RelativeToolTip": "DataAccess\\ActivityDatabaseManager.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAowEkAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-28T23:16:23.556Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-11-26T05:31:58.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EntertainmentActivity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\Models\\EntertainmentActivity.cs",
+              "RelativeDocumentMoniker": "Models\\EntertainmentActivity.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\Models\\EntertainmentActivity.cs",
+              "RelativeToolTip": "Models\\EntertainmentActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAvwBEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T06:44:28.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FitnessActivity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\Models\\FitnessActivity.cs",
+              "RelativeDocumentMoniker": "Models\\FitnessActivity.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\Models\\FitnessActivity.cs",
+              "RelativeToolTip": "Models\\FitnessActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T06:44:26.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\DataAccess\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "DataAccess\\DatabaseConnection.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\TAFE C#\\SEMESTER 2\\ICTPRG439 _Use pre-existing components\\Assessments\\Event 3\\TruongVo-ActivityManagerApp-Part3\\ActivityManagerApp\\DataAccess\\DatabaseConnection.cs",
+              "RelativeToolTip": "DataAccess\\DatabaseConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T05:06:37.058Z"
             }
           ]
         }
